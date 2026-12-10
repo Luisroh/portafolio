@@ -7,62 +7,94 @@
   <meta name="description" content="Portafolio de proyectos de desarrollo full-stack. Ensamblia, Meimei y más." />
   <style>
     :root {
-      --bg: #0f0a1a;
-      --bg-soft: #1a1228;
-      --card: #221833;
-      --card-hover: #2d2143;
-      --border: #3a2d52;
-      --text: #f3eefc;
-      --text-muted: #b8a9d4;
+      --bg: #0b0712;
+      --bg-soft: #140d20;
+      --card: #1c1229;
+      --card-hover: #261838;
+      --border: #34244d;
+      --text: #f5f0ff;
+      --text-muted: #b9a8d6;
       --accent: #a855f7;
       --accent-soft: #c084fc;
-      --accent-glow: rgba(168, 85, 247, 0.35);
-      --radius: 16px;
+      --accent-deep: #6d28d9;
+      --accent-glow: rgba(168, 85, 247, 0.4);
+      --radius: 18px;
       --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
+    html { scroll-behavior: smooth; }
+
     body {
       font-family: var(--font);
-      background: radial-gradient(circle at 20% 0%, #2a1a45 0%, var(--bg) 55%);
+      background:
+        radial-gradient(circle at 15% -10%, #3b1f6e 0%, transparent 45%),
+        radial-gradient(circle at 90% 10%, #4c1d95 0%, transparent 40%),
+        radial-gradient(circle at 50% 120%, #2a1a45 0%, var(--bg) 60%);
+      background-attachment: fixed;
       color: var(--text);
       min-height: 100vh;
-      line-height: 1.6;
+      line-height: 1.65;
       -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
     }
 
     .wrap {
-      max-width: 760px;
+      max-width: 780px;
       margin: 0 auto;
-      padding: 64px 24px 96px;
+      padding: 72px 24px 104px;
+      position: relative;
+    }
+
+    .wrap::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 120px;
+      height: 3px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, transparent, var(--accent), transparent);
+      opacity: 0.6;
     }
 
     header {
       text-align: center;
-      margin-bottom: 48px;
+      margin-bottom: 56px;
     }
 
     .avatar {
-      width: 84px;
-      height: 84px;
-      margin: 0 auto 20px;
+      width: 92px;
+      height: 92px;
+      margin: 0 auto 24px;
       border-radius: 50%;
-      background: linear-gradient(135deg, var(--accent), #6d28d9);
+      background: linear-gradient(135deg, var(--accent-soft), var(--accent-deep));
       display: grid;
       place-items: center;
-      font-size: 2rem;
+      font-size: 2.1rem;
       font-weight: 800;
       color: #fff;
-      box-shadow: 0 0 0 4px rgba(168, 85, 247, 0.15), 0 8px 32px var(--accent-glow);
+      letter-spacing: -0.02em;
+      box-shadow:
+        0 0 0 3px rgba(168, 85, 247, 0.18),
+        0 0 0 8px rgba(168, 85, 247, 0.06),
+        0 12px 40px var(--accent-glow);
+      animation: float 6s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
     }
 
     h1 {
-      font-size: clamp(1.8rem, 5vw, 2.6rem);
+      font-size: clamp(1.9rem, 5vw, 2.7rem);
       font-weight: 800;
-      letter-spacing: -0.03em;
-      margin-bottom: 8px;
-      background: linear-gradient(120deg, var(--text), var(--accent-soft));
+      letter-spacing: -0.035em;
+      margin-bottom: 12px;
+      background: linear-gradient(120deg, #fff 0%, var(--accent-soft) 60%, var(--accent) 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
@@ -70,46 +102,106 @@
 
     .subtitle {
       color: var(--text-muted);
-      font-size: 1.05rem;
-      max-width: 520px;
+      font-size: 0.98rem;
+      max-width: 600px;
       margin: 0 auto;
+      line-height: 1.75;
+      text-align: left;
+    }
+
+    .subtitle p + p {
+      margin-top: 14px;
+    }
+
+    .subtitle strong {
+      color: var(--accent-soft);
+      font-weight: 600;
     }
 
     .badge {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      margin-top: 16px;
-      padding: 6px 14px;
-      border: 1px solid var(--border);
+      gap: 8px;
+      margin-top: 22px;
+      padding: 7px 16px;
+      border: 1px solid rgba(168, 85, 247, 0.35);
       border-radius: 999px;
       font-size: 0.8rem;
+      font-weight: 600;
       color: var(--accent-soft);
       background: rgba(168, 85, 247, 0.08);
+      box-shadow: 0 0 20px rgba(168, 85, 247, 0.15);
+    }
+
+    .badge::before {
+      content: '';
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #4ade80;
+      box-shadow: 0 0 8px #4ade80;
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+
+    .divider {
+      height: 1px;
+      margin: 48px 0 40px;
+      background: linear-gradient(90deg, transparent, var(--border), transparent);
     }
 
     .projects {
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 20px;
     }
 
     .project {
+      position: relative;
       display: block;
-      padding: 24px;
+      padding: 26px;
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       text-decoration: none;
       color: inherit;
-      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+      overflow: hidden;
+      transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease,
+        background 0.25s ease;
+    }
+
+    .project::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: var(--radius);
+      padding: 1px;
+      background: linear-gradient(135deg, var(--accent), transparent 50%, var(--accent-soft));
+      -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+      pointer-events: none;
+    }
+
+    .project:hover::before {
+      opacity: 1;
     }
 
     .project:hover {
-      transform: translateY(-3px);
+      transform: translateY(-4px);
       background: var(--card-hover);
-      border-color: var(--accent);
-      box-shadow: 0 12px 32px rgba(168, 85, 247, 0.18);
+      box-shadow: 0 16px 40px rgba(168, 85, 247, 0.2);
     }
 
     .project-head {
@@ -117,29 +209,31 @@
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      margin-bottom: 8px;
+      margin-bottom: 10px;
     }
 
     .project-title {
-      font-size: 1.2rem;
+      font-size: 1.25rem;
       font-weight: 700;
       color: var(--text);
+      letter-spacing: -0.02em;
     }
 
     .project-arrow {
       color: var(--accent-soft);
-      font-size: 1.2rem;
-      transition: transform 0.2s ease;
+      font-size: 1.25rem;
+      transition: transform 0.25s ease;
     }
 
     .project:hover .project-arrow {
-      transform: translateX(4px);
+      transform: translateX(6px);
     }
 
     .project-desc {
       color: var(--text-muted);
       font-size: 0.95rem;
-      margin-bottom: 14px;
+      margin-bottom: 16px;
+      line-height: 1.65;
     }
 
     .tags {
@@ -149,19 +243,29 @@
     }
 
     .tag {
-      padding: 4px 10px;
+      padding: 4px 11px;
       border-radius: 999px;
-      font-size: 0.75rem;
+      font-size: 0.73rem;
       font-weight: 600;
-      background: rgba(168, 85, 247, 0.12);
+      letter-spacing: 0.01em;
+      background: rgba(168, 85, 247, 0.1);
       color: var(--accent-soft);
-      border: 1px solid rgba(168, 85, 247, 0.25);
+      border: 1px solid rgba(168, 85, 247, 0.22);
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .project:hover .tag {
+      background: rgba(168, 85, 247, 0.16);
+      border-color: rgba(168, 85, 247, 0.35);
     }
 
     .links {
       display: flex;
-      gap: 12px;
-      margin-top: 16px;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(168, 85, 247, 0.12);
       font-size: 0.85rem;
     }
 
@@ -170,15 +274,16 @@
       text-decoration: none;
       font-weight: 600;
       border-bottom: 1px solid transparent;
-      transition: border-color 0.2s ease;
+      transition: border-color 0.2s ease, color 0.2s ease;
     }
 
     .links a:hover {
+      color: #fff;
       border-color: var(--accent-soft);
     }
 
     footer {
-      margin-top: 64px;
+      margin-top: 72px;
       text-align: center;
       color: var(--text-muted);
       font-size: 0.85rem;
@@ -196,32 +301,36 @@
     .socials {
       display: flex;
       justify-content: center;
-      gap: 16px;
-      margin-bottom: 20px;
+      gap: 14px;
+      margin-bottom: 24px;
     }
 
     .socials a {
       display: grid;
       place-items: center;
-      width: 40px;
-      height: 40px;
+      width: 44px;
+      height: 44px;
       border-radius: 50%;
       background: var(--card);
       border: 1px solid var(--border);
       color: var(--text-muted);
-      font-size: 1rem;
-      transition: all 0.2s ease;
+      font-size: 0.95rem;
+      font-weight: 600;
+      transition: all 0.25s ease;
     }
 
     .socials a:hover {
-      color: var(--accent-soft);
+      color: #fff;
       border-color: var(--accent);
-      background: rgba(168, 85, 247, 0.1);
+      background: rgba(168, 85, 247, 0.15);
+      transform: translateY(-3px);
+      box-shadow: 0 8px 24px rgba(168, 85, 247, 0.25);
     }
 
     @media (max-width: 480px) {
-      .wrap { padding: 40px 16px 72px; }
-      .project { padding: 20px; }
+      .wrap { padding: 48px 18px 80px; }
+      .project { padding: 22px; }
+      .subtitle { font-size: 0.93rem; }
     }
   </style>
 </head>
@@ -230,11 +339,23 @@
     <header>
       <div class="avatar">LA</div>
       <h1>Luis Robert Huertas Araya</h1>
-      <p class="subtitle">
-        Busco trabajo ya. Siempre dispuesto a aprender, en búsqueda constante de nuevos retos y conocimientos.
-      </p>
-      <span class="badge">● Disponible para trabajar</span>
+      <div class="subtitle">
+        <p>
+          <strong>Desarrollador Full Stack Junior</strong> con especial interés en backend, bases de datos y
+          desarrollo de aplicaciones web. Actualmente amplío mi formación en Programación Python,
+          Inteligencia Artificial y Big Data.
+        </p>
+        <p>
+          Destaco por mi capacidad de <strong>aprendizaje</strong>, <strong>disciplina</strong> y
+          <strong>autonomía</strong>, adquiridas en una trayectoria profesional diversa y en el aprendizaje
+          autodidacta. Afronto cada proyecto con <strong>curiosidad</strong>, <strong>atención al detalle</strong>
+          y el <strong>compromiso</strong> de comprender en profundidad las tecnologías con las que trabajo.
+        </p>
+      </div>
+      <span class="badge">Disponible para trabajar</span>
     </header>
+
+    <div class="divider"></div>
 
     <main class="projects">
       <!-- Proyecto 1: Ensamblia -->
@@ -269,13 +390,12 @@
           <span class="project-arrow">→</span>
         </div>
         <p class="project-desc">
-          Sitio web de la estética de mi madre. Hecho con amor y para tener proyectos completos
-          y funcionales que presentar.
+          Sitio web para la estética Meimei. Proyecto Django completo,
+          con una experiencia visual cuidada para mostrar el trabajo del negocio.
         </p>
         <div class="tags">
-          <span class="tag">React</span>
-          <span class="tag">Vite</span>
-          <span class="tag">CSS Modules</span>
+          <span class="tag">Django</span>
+          <span class="tag">HTML5/CSS3</span>
           <span class="tag">Responsive</span>
         </div>
         <div class="links">
