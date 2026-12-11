@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Habilidades e Idiomas · Luis Robert Huertas Araya</title>
+  <meta name="description" content="Tecnologías e idiomas de Luis Robert Huertas Araya." />
+ 
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+</head>
+<body>
+  <div class="wrap">
+    
+    <!-- Navegación -->
+    <nav class="main-nav">
+      <a class="brand" href="index.html">LA</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Sobre mí</a></li>
+        <li><a href="experiencia.html">Experiencia</a></li>
+        <li><a href="habilidades.html" class="active">Habilidades</a></li>
+        <li><a href="proyectos.html">Proyectos</a></li>
+        <a href="CV_Robert_Araya.pdf" download class="cv-button">📄 Descargar CV en PDF</a>
+      </ul>
+      <div class="lang-switch">
+        <a href="habilidades.html" class="active">ES</a>
+        <a href="habilidades-en.html">EN</a>
+        <a href="habilidades-ca.html">CA</a>
+      </div>
+    </nav>
+
+    <!-- Cabecera -->
+    <header>
+      <h1>Habilidades e Idiomas</h1>
+      <p class="subtitle">Tecnologías que domino y los idiomas que hablo.</p>
+    </header>
+
+    <!-- Sección de Tecnologías -->
+    <section>
+      <h2>Tecnologías</h2>
+      
+      <div class="skill-group reveal">
+        <h3>Lenguajes y Frontend</h3>
+        <div class="skills-grid">
+          <div class="skill"><i class="devicon-python-plain colored"></i> Python</div>
+          <div class="skill"><i class="devicon-javascript-plain colored"></i> JavaScript</div>
+          <div class="skill"><i class="devicon-html5-plain colored"></i> HTML5</div>
+          <div class="skill"><i class="devicon-css3-plain colored"></i> CSS3</div>
+          <div class="skill"><i class="devicon-react-original colored"></i> React</div>
+          <div class="skill"><i class="devicon-bootstrap-plain colored"></i> Bootstrap</div>
+          <div class="skill"><i class="devicon-tailwindcss-plain colored"></i> Tailwind CSS</div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal reveal-delay-1">
+        <h3>Backend y Bases de Datos</h3>
+        <div class="skills-grid">
+          <div class="skill"><i class="devicon-nodejs-plain colored"></i> Node.js</div>
+          <div class="skill"><i class="devicon-django-plain colored"></i> Django</div>
+          <div class="skill"><i class="devicon-postgresql-plain colored"></i> PostgreSQL</div>
+          <div class="skill"><i class="devicon-sqlite-plain colored"></i> SQLite</div>
+          <div class="skill"><i class="devicon-redis-plain colored"></i> Redis</div>
+          <div class="skill">🔗 APIs REST</div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal reveal-delay-2">
+        <h3>DevOps, Servidores y Tiempo Real</h3>
+        <div class="skills-grid">
+          <div class="skill"><i class="devicon-docker-plain colored"></i> Docker</div>
+          <div class="skill"><i class="devicon-linux-plain colored"></i> Comandos Linux</div>
+          <div class="skill"><i class="devicon-nginx-original colored"></i> Nginx / Despliegue</div>
+          <div class="skill">⚡ WebSockets (Tiempo Real)</div>
+          <div class="skill">🚀 Uvicorn / Gunicorn</div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal reveal-delay-3">
+        <h3>Herramientas y Otros</h3>
+        <div class="skills-grid">
+          <div class="skill"><i class="devicon-git-plain colored"></i> Git</div>
+          <div class="skill"><i class="devicon-github-original colored"></i> GitHub</div>
+          <div class="skill">🤖 IA Generativa</div>
+          <div class="skill"><i class="devicon-apache-plain colored"></i> Apache Hadoop (en formación)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Idiomas -->
+    <section>
+      <h2>Idiomas</h2>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        
+        <!-- Castellano -->
+        <div class="reveal bg-[rgba(34,24,51,0.5)] backdrop-blur-md border border-[var(--border)] rounded-2xl p-5 hover:border-[var(--accent)] transition-colors duration-300">
+          <div class="flex justify-between items-center mb-3">
+            <div class="flex items-center gap-3">
+              <span class="text-2xl">🇪🇸</span>
+              <span class="font-bold text-[var(--text)]">Castellano</span>
+            </div>
+            <span class="text-xs font-bold px-2 py-1 bg-[rgba(168,85,247,0.15)] text-[var(--accent-soft)] rounded-full">Nativo</span>
+          </div>
+          <div class="w-full bg-[var(--bg-soft)] rounded-full h-2">
+            <div class="bg-gradient-to-r from-[var(--accent)] to-[var(--accent-soft)] h-2 rounded-full" style="width: 100%"></div>
+          </div>
+        </div>
+
+        <!-- Catalán -->
+        <div class=" reveal reveal-delay-1 [var(--card)] border border-[var(--border)] rounded-2xl p-5 hover:border-[var(--accent)] transition-colors duration-300">
+          <div class="flex justify-between items-center mb-3">
+            <div class="flex items-center gap-3">
+              <span class="text-2xl">🏴󠁥󠁳󠁣󠁴󠁿</span>
+              <span class="font-bold text-[var(--text)]">Catalán</span>
+            </div>
+            <span class="text-xs font-bold px-2 py-1 bg-[rgba(168,85,247,0.15)] text-[var(--accent-soft)] rounded-full">Avanzado</span>
+          </div>
+          <div class="w-full bg-[var(--bg-soft)] rounded-full h-2">
+            <div class="bg-gradient-to-r from-[var(--accent)] to-[var(--accent-soft)] h-2 rounded-full" style="width: 85%"></div>
+          </div>
+        </div>
+
+        <!-- Inglés -->
+        <div class=" reveal reveal-delay-2 [var(--card)] border border-[var(--border)] rounded-2xl p-5 hover:border-[var(--accent)] transition-colors duration-300">
+          <div class="flex justify-between items-center mb-3">
+            <div class="flex items-center gap-3">
+              <span class="text-2xl">🇬🇧</span>
+              <span class="font-bold text-[var(--text)]">Inglés</span>
+            </div>
+            <span class="text-xs font-bold px-2 py-1 bg-[rgba(168,85,247,0.15)] text-[var(--accent-soft)] rounded-full">Avanzado</span>
+          </div>
+          <div class="w-full bg-[var(--bg-soft)] rounded-full h-2">
+            <div class="bg-gradient-to-r from-[var(--accent)] to-[var(--accent-soft)] h-2 rounded-full" style="width: 85%"></div>
+          </div>
+        </div>
+
+        <!-- Italiano -->
+        <div class="reveal reveal-delay-3 [var(--card)] border border-[var(--border)] rounded-2xl p-5 hover:border-[var(--accent)] transition-colors duration-300">
+          <div class="flex justify-between items-center mb-3">
+            <div class="flex items-center gap-3">
+              <span class="text-2xl">🇮🇹</span>
+              <span class="font-bold text-[var(--text)]">Italiano</span>
+            </div>
+            <span class="text-xs font-bold px-2 py-1 bg-[rgba(168,85,247,0.15)] text-[var(--accent-soft)] rounded-full">Intermedio</span>
+          </div>
+          <div class="w-full bg-[var(--bg-soft)] rounded-full h-2">
+            <div class="bg-gradient-to-r from-[var(--accent)] to-[var(--accent-soft)] h-2 rounded-full" style="width: 60%"></div>
+          </div>
+        </div>
+
+        <!-- Francés -->
+        <div class="reveal reveal-delay-4 [var(--card)] border border-[var(--border)] rounded-2xl p-5 hover:border-[var(--accent)] transition-colors duration-300">
+          <div class="flex justify-between items-center mb-3">
+            <div class="flex items-center gap-3">
+              <span class="text-2xl">🇫🇷</span>
+              <span class="font-bold text-[var(--text)]">Francés</span>
+            </div>
+            <span class="text-xs font-bold px-2 py-1 bg-[rgba(168,85,247,0.15)] text-[var(--accent-soft)] rounded-full">Intermedio</span>
+          </div>
+          <div class="w-full bg-[var(--bg-soft)] rounded-full h-2">
+            <div class="bg-gradient-to-r from-[var(--accent)] to-[var(--accent-soft)] h-2 rounded-full" style="width: 60%"></div>
+          </div>
+        </div>
+
+        <!-- Japonés -->
+        <div class=" reveal reveal-delay-5 [var(--card)] border border-[var(--border)] rounded-2xl p-5 hover:border-[var(--accent)] transition-colors duration-300">
+          <div class="flex justify-between items-center mb-3">
+            <div class="flex items-center gap-3">
+              <span class="text-2xl">🇯🇵</span>
+              <span class="font-bold text-[var(--text)]">Japonés</span>
+            </div>
+            <span class="text-xs font-bold px-2 py-1 bg-[rgba(168,85,247,0.15)] text-[var(--accent-soft)] rounded-full">Intermedio</span>
+          </div>
+          <div class="w-full bg-[var(--bg-soft)] rounded-full h-2">
+            <div class="bg-gradient-to-r from-[var(--accent)] to-[var(--accent-soft)] h-2 rounded-full" style="width: 60%"></div>
+          </div>
+        </div>
+
+        <!-- Alemán -->
+        <div class=" reveal reveal-delay-6 [var(--card)] border border-[var(--border)] rounded-2xl p-5 hover:border-[var(--accent)] transition-colors duration-300">
+          <div class="flex justify-between items-center mb-3">
+            <div class="flex items-center gap-3">
+              <span class="text-2xl">🇩🇪</span>
+              <span class="font-bold text-[var(--text)]">Alemán</span>
+            </div>
+            <span class="text-xs font-bold px-2 py-1 bg-[rgba(168,85,247,0.15)] text-[var(--accent-soft)] rounded-full">Bajo</span>
+          </div>
+          <div class="w-full bg-[var(--bg-soft)] rounded-full h-2">
+            <div class="bg-gradient-to-r from-[var(--accent)] to-[var(--accent-soft)] h-2 rounded-full" style="width: 30%"></div>
+          </div>
+        </div>
+
+        <!-- Chino -->
+        <div class=" reveal reveal-delay-7 [var(--card)] border border-[var(--border)] rounded-2xl p-5 hover:border-[var(--accent)] transition-colors duration-300">
+          <div class="flex justify-between items-center mb-3">
+            <div class="flex items-center gap-3">
+              <span class="text-2xl">🇨🇳</span>
+              <span class="font-bold text-[var(--text)]">Chino</span>
+            </div>
+            <span class="text-xs font-bold px-2 py-1 bg-[rgba(168,85,247,0.15)] text-[var(--accent-soft)] rounded-full">Básico</span>
+          </div>
+          <div class="w-full bg-[var(--bg-soft)] rounded-full h-2">
+            <div class="bg-gradient-to-r from-[var(--accent)] to-[var(--accent-soft)] h-2 rounded-full" style="width: 20%"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="socials">
+        <a href="https://github.com/Luisroh" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GH</a>
+        <a href="https://linkedin.com/in/luis-huertas-dev" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+        <a href="mailto:l.r.h.araya@gmail.com" aria-label="Email">@</a>
+      </div>
+      <p>© 2026 Luis Robert Huertas Araya · Hecho con ♥ y mucho café</p>
+    </footer>
+
+  </div>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>
