@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proyectos · Luis Robert Huertas Araya</title>
+  <meta name="description" content="Proyectos de desarrollo full-stack: Ensamblia y Meimei." />
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    
+    <!-- Navegación -->
+    <nav class="main-nav">
+      <a class="brand" href="index.html">LA</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Sobre mí</a></li>
+        <li><a href="experiencia.html">Experiencia</a></li>
+        <li><a href="habilidades.html">Habilidades</a></li>
+        <li><a href="proyectos.html" class="active">Proyectos</a></li>
+        <a href="CV_Robert_Araya.pdf" download class="cv-button">📄 Descargar CV en PDF</a>
+      </ul>
+      <div class="lang-switch">
+        <a href="proyectos.html" class="active">ES</a>
+        <a href="proyectos-en.html">EN</a>
+        <a href="proyectos-ca.html">CA</a>
+      </div>
+    </nav>
+
+    <!-- Cabecera -->
+    <header>
+      <h1>Proyectos</h1>
+      <p class="subtitle">Proyectos completos y funcionales que he construido.</p>
+    </header>
+
+    <!-- Lista de Proyectos -->
+    <main class="projects">
+      
+      <!-- Proyecto 1: Ensamblia -->
+      <article class="project reveal">
+        <div class="project-head">
+          <span class="project-title">
+            <a href="https://ensamblia-frontend.onrender.com" target="_blank" rel="noopener noreferrer">🎸 Ensamblia →</a>
+          </span>
+        </div>
+        <p class="project-desc">
+          Red social para músicos, grupos y locales. Perfiles, anuncios, chat en tiempo real,
+          match con motivos y calendario de eventos.
+        </p>
+        <div class="tags">
+          <span class="tag">Django</span>
+          <span class="tag">DRF</span>
+          <span class="tag">Channels</span>
+          <span class="tag">React</span>
+          <span class="tag">WebSockets</span>
+          <span class="tag">PostgreSQL</span>
+        </div>
+        <div class="links">
+          <a href="https://ensamblia-frontend.onrender.com" target="_blank" rel="noopener noreferrer">Demo en vivo</a>
+          <a href="https://github.com/Luisroh/ensamblia" target="_blank" rel="noopener noreferrer">Repositorio</a>
+          <a href="https://ensamblia.onrender.com/api/docs/" target="_blank" rel="noopener noreferrer">API Docs</a>
+        </div>
+      </article>
+
+      <!-- Proyecto 2: Meimei -->
+      <article class="project reveal reveal-delay-1">
+        <div class="project-head">
+          <span class="project-title">
+            <a href="https://meimei-website.onrender.com" target="_blank" rel="noopener noreferrer">🌸 Meimei →</a>
+          </span>
+        </div>
+        <p class="project-desc">
+          Sitio web de la estética de mi madre. Hecho con amor y para tener proyectos completos
+          y funcionales que presentar.
+        </p>
+        <div class="tags">
+          <span class="tag">React</span>
+          <span class="tag">Vite</span>
+          <span class="tag">CSS Modules</span>
+          <span class="tag">Responsive</span>
+        </div>
+        <div class="links">
+          <a href="https://meimei-website.onrender.com" target="_blank" rel="noopener noreferrer">Demo en vivo</a>
+          <a href="https://github.com/Luisroh/Meimei-website" target="_blank" rel="noopener noreferrer">Repositorio</a>
+        </div>
+      </article>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="socials">
+        <a href="https://github.com/Luisroh" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GH</a>
+        <a href="https://linkedin.com/in/luis-huertas-dev" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+        <a href="mailto:l.r.h.araya@gmail.com" aria-label="Email">@</a>
+      </div>
+      <p>© 2026 Luis Robert Huertas Araya · Hecho con ♥ y mucho café</p>
+    </footer>
+
+  </div>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>

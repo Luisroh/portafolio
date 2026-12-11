@@ -3,296 +3,81 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Luis Robert Huertas Araya · Portafolio</title>
-  <meta name="description" content="Portafolio de proyectos de desarrollo full-stack. Ensamblia, Meimei y más." />
-  <style>
-    :root {
-      --bg: #0f0a1a;
-      --bg-soft: #1a1228;
-      --card: #221833;
-      --card-hover: #2d2143;
-      --border: #3a2d52;
-      --text: #f3eefc;
-      --text-muted: #b8a9d4;
-      --accent: #a855f7;
-      --accent-soft: #c084fc;
-      --accent-glow: rgba(168, 85, 247, 0.35);
-      --radius: 16px;
-      --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      font-family: var(--font);
-      background: radial-gradient(circle at 20% 0%, #2a1a45 0%, var(--bg) 55%);
-      color: var(--text);
-      min-height: 100vh;
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .wrap {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 64px 24px 96px;
-    }
-
-    header {
-      text-align: center;
-      margin-bottom: 48px;
-    }
-
-    .avatar {
-      width: 84px;
-      height: 84px;
-      margin: 0 auto 20px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--accent), #6d28d9);
-      display: grid;
-      place-items: center;
-      font-size: 2rem;
-      font-weight: 800;
-      color: #fff;
-      box-shadow: 0 0 0 4px rgba(168, 85, 247, 0.15), 0 8px 32px var(--accent-glow);
-    }
-
-    h1 {
-      font-size: clamp(1.8rem, 5vw, 2.6rem);
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      margin-bottom: 8px;
-      background: linear-gradient(120deg, var(--text), var(--accent-soft));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-
-    .subtitle {
-      color: var(--text-muted);
-      font-size: 1.05rem;
-      max-width: 520px;
-      margin: 0 auto;
-    }
-
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      margin-top: 16px;
-      padding: 6px 14px;
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      font-size: 0.8rem;
-      color: var(--accent-soft);
-      background: rgba(168, 85, 247, 0.08);
-    }
-
-    .projects {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-
-    .project {
-      display: block;
-      padding: 24px;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      text-decoration: none;
-      color: inherit;
-      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
-    }
-
-    .project:hover {
-      transform: translateY(-3px);
-      background: var(--card-hover);
-      border-color: var(--accent);
-      box-shadow: 0 12px 32px rgba(168, 85, 247, 0.18);
-    }
-
-    .project-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 8px;
-    }
-
-    .project-title {
-      font-size: 1.2rem;
-      font-weight: 700;
-      color: var(--text);
-    }
-
-    .project-arrow {
-      color: var(--accent-soft);
-      font-size: 1.2rem;
-      transition: transform 0.2s ease;
-    }
-
-    .project:hover .project-arrow {
-      transform: translateX(4px);
-    }
-
-    .project-desc {
-      color: var(--text-muted);
-      font-size: 0.95rem;
-      margin-bottom: 14px;
-    }
-
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .tag {
-      padding: 4px 10px;
-      border-radius: 999px;
-      font-size: 0.75rem;
-      font-weight: 600;
-      background: rgba(168, 85, 247, 0.12);
-      color: var(--accent-soft);
-      border: 1px solid rgba(168, 85, 247, 0.25);
-    }
-
-    .links {
-      display: flex;
-      gap: 12px;
-      margin-top: 16px;
-      font-size: 0.85rem;
-    }
-
-    .links a {
-      color: var(--accent-soft);
-      text-decoration: none;
-      font-weight: 600;
-      border-bottom: 1px solid transparent;
-      transition: border-color 0.2s ease;
-    }
-
-    .links a:hover {
-      border-color: var(--accent-soft);
-    }
-
-    footer {
-      margin-top: 64px;
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 0.85rem;
-    }
-
-    footer a {
-      color: var(--accent-soft);
-      text-decoration: none;
-    }
-
-    footer a:hover {
-      text-decoration: underline;
-    }
-
-    .socials {
-      display: flex;
-      justify-content: center;
-      gap: 16px;
-      margin-bottom: 20px;
-    }
-
-    .socials a {
-      display: grid;
-      place-items: center;
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      background: var(--card);
-      border: 1px solid var(--border);
-      color: var(--text-muted);
-      font-size: 1rem;
-      transition: all 0.2s ease;
-    }
-
-    .socials a:hover {
-      color: var(--accent-soft);
-      border-color: var(--accent);
-      background: rgba(168, 85, 247, 0.1);
-    }
-
-    @media (max-width: 480px) {
-      .wrap { padding: 40px 16px 72px; }
-      .project { padding: 20px; }
-    }
-  </style>
+  <title>Luis Robert Huertas Araya · Sobre mí</title>
+  <meta name="description" content="Portafolio y CV de Luis Robert Huertas Araya, Desarrollador Full Stack Junior." />
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
   <div class="wrap">
-    <header>
-      <div class="avatar">LA</div>
+    
+    <!-- Navegación -->
+    <nav class="main-nav">
+      <a class="brand" href="index.html">LA</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Sobre mí</a></li>
+        <li><a href="experiencia.html">Experiencia</a></li>
+        <li><a href="habilidades.html">Habilidades</a></li>
+        <li><a href="proyectos.html">Proyectos</a></li>
+        <a href="CV_Robert_Araya.pdf" download class="cv-button">📄 Descargar CV en PDF</a>
+      </ul>
+      <div class="lang-switch">
+        <a href="index.html" class="active">ES</a>
+        <a href="index-en.html">EN</a>
+        <a href="index-ca.html">CA</a>
+      </div>
+    </nav>
+
+    <!-- Cabecera / Hero -->
+    <header  class="reveal">
+      <div class="avatar">
+        <img src="perfil.jpg" alt="Foto de perfil de Luis Robert Huertas Araya" />
+      </div>
       <h1>Luis Robert Huertas Araya</h1>
       <p class="subtitle">
-        Busco trabajo ya. Siempre dispuesto a aprender, en búsqueda constante de nuevos retos y conocimientos.
+        Desarrollador Full Stack Junior con especial interés en backend, bases de datos y desarrollo de aplicaciones web.
       </p>
+      
+      <!-- Información de contacto extraída de tu PDF -->
+      <div class="contact-info">
+        <a href="mailto:l.r.h.araya@gmail.com">l.r.h.araya@gmail.com</a>
+        <span>·</span>
+        <a href="tel:+34679147229">(+34) 679 147 229</a>
+        <span>·</span>
+        <a href="https://linkedin.com/in/luis-huertas-dev" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span>·</span>
+        <a href="https://github.com/Luisroh" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+
       <span class="badge">● Disponible para trabajar</span>
+      
     </header>
 
-    <main class="projects">
-      <!-- Proyecto 1: Ensamblia -->
-      <a class="project" href="https://ensamblia-frontend.onrender.com" target="_blank" rel="noopener noreferrer">
-        <div class="project-head">
-          <span class="project-title">🎸 Ensamblia</span>
-          <span class="project-arrow">→</span>
-        </div>
-        <p class="project-desc">
-          Red social para músicos, grupos y locales. Perfiles, anuncios, chat en tiempo real,
-          match con motivos y calendario de eventos.
-        </p>
-        <div class="tags">
-          <span class="tag">Django</span>
-          <span class="tag">DRF</span>
-          <span class="tag">Channels</span>
-          <span class="tag">React</span>
-          <span class="tag">WebSockets</span>
-          <span class="tag">PostgreSQL</span>
-        </div>
-        <div class="links">
-          <a href="https://ensamblia-frontend.onrender.com" target="_blank" rel="noopener noreferrer">Demo en vivo</a>
-          <a href="https://github.com/Luisroh/ensamblia" target="_blank" rel="noopener noreferrer">Repositorio</a>
-          <a href="https://ensamblia.onrender.com/api/docs/" target="_blank" rel="noopener noreferrer">API Docs</a>
-        </div>
-      </a>
+    <!-- Sección Sobre mí -->
+    <section  class="reveal">
+      <h2>Sobre mí</h2>
+      <p style="color: var(--text-muted); margin-bottom: 16px;">
+        Actualmente amplío mi formación en Programación Python, Inteligencia Artificial y Big Data.
+      </p>
+      <p style="color: var(--text-muted);">
+        Destaco por mi capacidad de aprendizaje, disciplina y autonomía, adquiridas en una trayectoria profesional diversa y en el aprendizaje autodidacta. Afronto cada proyecto con curiosidad, atención al detalle y el compromiso de comprender en profundidad las tecnologías con las que trabajo para construir soluciones de calidad.
+      </p>
+    </section>
 
-      <!-- Proyecto 2: Meimei -->
-      <a class="project" href="https://meimei-website.onrender.com" target="_blank" rel="noopener noreferrer">
-        <div class="project-head">
-          <span class="project-title">🌸 Meimei</span>
-          <span class="project-arrow">→</span>
-        </div>
-        <p class="project-desc">
-          Sitio web de la estética de mi madre. Hecho con amor y para tener proyectos completos
-          y funcionales que presentar.
-        </p>
-        <div class="tags">
-          <span class="tag">React</span>
-          <span class="tag">Vite</span>
-          <span class="tag">CSS Modules</span>
-          <span class="tag">Responsive</span>
-        </div>
-        <div class="links">
-          <a href="https://meimei-website.onrender.com" target="_blank" rel="noopener noreferrer">Demo en vivo</a>
-          <a href="https://github.com/Luisroh/Meimei-website" target="_blank" rel="noopener noreferrer">Repositorio</a>
-        </div>
-      </a>
-    </main>
-
+    <!-- Footer -->
     <footer>
       <div class="socials">
         <a href="https://github.com/Luisroh" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GH</a>
-        <a href="https://linkedin.com/in/luis-robert-huertas-araya-75b0512ab" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+        <a href="https://linkedin.com/in/luis-huertas-dev" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
         <a href="mailto:l.r.h.araya@gmail.com" aria-label="Email">@</a>
       </div>
       <p>© 2026 Luis Robert Huertas Araya · Hecho con ♥ y mucho café</p>
     </footer>
+
   </div>
+
+    <script src="js/main.js"></script>
+
 </body>
 </html>
