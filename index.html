@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+  <canvas id="particles-bg"></canvas>
   <div class="wrap">
     
     <!-- Navegación -->
@@ -20,7 +21,6 @@
         <li><a href="experiencia.html">Experiencia</a></li>
         <li><a href="habilidades.html">Habilidades</a></li>
         <li><a href="proyectos.html">Proyectos</a></li>
-        <a href="CV_Robert_Araya.pdf" download class="cv-button">📄 Descargar CV en PDF</a>
       </ul>
       <div class="lang-switch">
         <a href="index.html" class="active">ES</a>
@@ -30,16 +30,16 @@
     </nav>
 
     <!-- Cabecera / Hero -->
-    <header  class="reveal">
+    <header class="reveal">
       <div class="avatar">
         <img src="perfil.jpg" alt="Foto de perfil de Luis Robert Huertas Araya" />
       </div>
       <h1>Luis Robert Huertas Araya</h1>
       <p class="subtitle">
-        Desarrollador Full Stack Junior con especial interés en backend, bases de datos y desarrollo de aplicaciones web.
+        Desarrollador <span class="highlight">Full Stack Junior</span>
       </p>
       
-      <!-- Información de contacto extraída de tu PDF -->
+      <!-- Información de contacto -->
       <div class="contact-info">
         <a href="mailto:l.r.h.araya@gmail.com">l.r.h.araya@gmail.com</a>
         <span>·</span>
@@ -50,19 +50,32 @@
         <a href="https://github.com/Luisroh" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
 
-      <span class="badge">● Disponible para trabajar</span>
-      
+      <div class="header-cta">
+        <span class="badge">
+          <span class="dot"></span>
+          Disponible para trabajar
+        </span>
+        <a href="CV_Robert_Araya.pdf" download class="cv-button">📄 Descargar CV en PDF</a>
+      </div>
     </header>
 
     <!-- Sección Sobre mí -->
-    <section  class="reveal">
+    <section class="reveal reveal-delay-1">
       <h2>Sobre mí</h2>
-      <p style="color: var(--text-muted); margin-bottom: 16px;">
-        Actualmente amplío mi formación en Programación Python, Inteligencia Artificial y Big Data.
-      </p>
-      <p style="color: var(--text-muted);">
-        Destaco por mi capacidad de aprendizaje, disciplina y autonomía, adquiridas en una trayectoria profesional diversa y en el aprendizaje autodidacta. Afronto cada proyecto con curiosidad, atención al detalle y el compromiso de comprender en profundidad las tecnologías con las que trabajo para construir soluciones de calidad.
-      </p>
+      
+      <div class="about-card">
+        <p>
+          Destaco por mi capacidad de <span class="highlight">aprendizaje</span>, <span class="highlight">disciplina</span> y <span class="highlight">autonomía</span>, adquiridas en una trayectoria profesional diversa y en el aprendizaje autodidacta. Afronto cada proyecto con curiosidad, <span class="highlight">atención al detalle</span> y el compromiso de comprender en profundidad las tecnologías con las que trabajo para construir <span class="highlight-strong">soluciones de calidad</span>.
+        </p>
+        
+        <p>
+          Me gusta considerarme una <span class="highlight-strong">mente inquieta</span>. Desde siempre, me ha interesado todo lo que me rodea: su porqué, lo que hay detrás, su funcionamiento, su razón de ser... Mi gusto por el estudio me ha permitido cultivar la mente en ámbitos muy diversos y también el poder aprender sin miedo a lo que venga.
+        </p>
+        
+        <p class="about-highlight">
+          🎯 Actualmente amplío mi formación en <span class="highlight">Programación Python</span>, <span class="highlight">Inteligencia Artificial</span> y <span class="highlight">Big Data</span>.
+        </p>
+      </div>
     </section>
 
     <!-- Footer -->
@@ -77,7 +90,7 @@
 
   </div>
 
-    <script src="js/main.js"></script>
+  <script src="js/main.js"></script>
 
 </body>
 </html>

@@ -593,6 +593,198 @@ footer {
   border: 1px solid var(--border);
 }
 
+/* =========================================
+   DETALLES VISUALES: SOBRE MÍ
+   ========================================= */
+
+/* --- Badge "Disponible" con purpura fosforito --- */
+.header-cta {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(135deg, var(--accent), #7c3aed);
+  border: 1px solid var(--accent-soft);
+  box-shadow: 0 0 20px rgba(168, 85, 247, 0.6), 0 0 40px rgba(168, 85, 247, 0.3);
+  animation: pulseGlow 2.5s ease-in-out infinite;
+}
+
+.badge .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #4ade80; /* Verde fosforito */
+  box-shadow: 0 0 8px #4ade80;
+  animation: blink 1.5s infinite;
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.6), 0 0 40px rgba(168, 85, 247, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(168, 85, 247, 0.9), 0 0 60px rgba(168, 85, 247, 0.5);
+  }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+/* --- Resaltado de palabras clave --- */
+.highlight {
+  background: rgba(168, 85, 247, 0.2);
+  color: var(--accent-soft);
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.highlight:hover {
+  background: rgba(168, 85, 247, 0.4);
+  color: #fff;
+}
+
+.highlight-strong {
+  color: var(--accent-soft);
+  font-weight: 700;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 1px;
+}
+
+/* --- Tarjeta "Sobre mí" con efecto cristal --- */
+.about-card {
+  background: rgba(34, 24, 51, 0.5);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  color: var(--text-muted);
+  font-size: 0.98rem;
+  line-height: 1.75;
+}
+
+.about-card p {
+  margin-bottom: 16px;
+}
+
+.about-card p:last-child {
+  margin-bottom: 0;
+}
+
+.about-highlight {
+  background: rgba(168, 85, 247, 0.12);
+  border-left: 3px solid var(--accent);
+  padding: 12px 16px;
+  border-radius: 0 8px 8px 0;
+  color: var(--text) !important;
+  font-weight: 500;
+  margin-top: 20px;
+}
+
+/* --- Anillo animado en el avatar --- */
+.avatar {
+  position: relative;
+}
+
+.avatar::after {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 2px solid var(--accent);
+  opacity: 0.6;
+  animation: ringPulse 3s ease-in-out infinite;
+}
+
+/* =========================================
+   FONDO VIVO: AURORAS + REJILLA + PARTÍCULAS
+   ========================================= */
+
+/* Canvas de partículas: ocupa toda la pantalla y queda detrás de todo */
+#particles-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -2;
+  pointer-events: none;
+}
+
+/* Rejilla sutil de fondo */
+html::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -3;
+  background-image:
+    linear-gradient(rgba(168, 85, 247, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(168, 85, 247, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+  pointer-events: none;
+}
+
+/* Auroras: dos manchas de color que se mueven */
+body::after {
+  content: "";
+  position: fixed;
+  inset: -20%;
+  z-index: -4;
+  background:
+    radial-gradient(circle at 20% 30%, rgba(168, 85, 247, 0.35) 0%, transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(109, 40, 217, 0.35) 0%, transparent 40%),
+    radial-gradient(circle at 50% 90%, rgba(192, 132, 252, 0.2) 0%, transparent 35%);
+  filter: blur(40px);
+  animation: auroraMove 20s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+@keyframes auroraMove {
+  0%   { transform: translate(0, 0) scale(1); }
+  33%  { transform: translate(5%, -5%) scale(1.1); }
+  66%  { transform: translate(-5%, 5%) scale(0.95); }
+  100% { transform: translate(3%, 3%) scale(1.05); }
+}
+
+/* Quitamos el fondo sólido del body para que se vean las capas */
+body {
+  background: transparent !important;
+}
+
+/* Aseguramos que el contenido esté por encima */
+.wrap {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes ringPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.2;
+  }
+}
+
 @media (max-width: 480px) {
   .wrap { padding: 24px 16px 72px; }
   nav.main-nav { flex-direction: column; align-items: flex-start; }
