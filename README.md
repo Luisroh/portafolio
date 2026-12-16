@@ -70,7 +70,7 @@ Para actualizarla, solo hay que editar `index.html` y hacer push a `main`.
 ## 📬 Contacto
 
 - **Email**: [l.r.h.araya@gmail.com](mailto:l.r.h.araya@gmail.com)
-- **LinkedIn**: [luis-robert-huertas-araya-75b0512ab](https://linkedin.com/in/luis-robert-huertas-araya-75b0512ab)
+- **LinkedIn**: [luis-robert-huertas-araya-75b0512ab](https://linkedin.com/in/luis-huertas-dev)
 - **GitHub**: [Luisroh](https://github.com/Luisroh)
 
 ---
