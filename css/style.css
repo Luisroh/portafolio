@@ -855,6 +855,12 @@ body::after {
   mix-blend-mode: screen;
 }
 
+.custom-cursor.cursor-hover {
+  width: 40px;
+  height: 40px;
+  background: radial-gradient(circle, rgba(192, 132, 252, 0.9), transparent 70%);
+}
+
 a:hover ~ .custom-cursor,
 button:hover ~ .custom-cursor {
   width: 40px;
