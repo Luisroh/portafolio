@@ -1,4 +1,4 @@
-# 🌸 Portafolio · Luis Robert Huertas Araya
+# Portafolio · Luis Robert Huertas Araya
 
 > Desarrollador full-stack en búsqueda activa de trabajo.  
 > Siempre dispuesto a aprender, con ganas de nuevos retos y conocimientos.
