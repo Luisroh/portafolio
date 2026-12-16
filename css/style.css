@@ -18,18 +18,20 @@
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
+html {
+  background-color: var(--bg);
+}
+
 body {
   font-family: var(--font);
-  background: radial-gradient(circle at 20% 0%, #2a1a45 0%, var(--bg) 55%);
+  background: transparent; /* Quitamos el gradiente sólido */
   color: var(--text);
   min-height: 100vh;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  position: relative; /* Necesario para que el fondo se posicione bien */
 }
 
-/* =========================================
-   FONDO ANIMADO Y MAGIA VISUAL
-   ========================================= */
 body::before {
   content: "";
   position: fixed;
@@ -37,9 +39,10 @@ body::before {
   left: -50%;
   width: 200%;
   height: 200%;
-  background: radial-gradient(circle at 50% 50%, rgba(168, 85, 247, 0.15) 0%, transparent 60%);
-  z-index: -1;
-  pointer-events: none; /* Para que no bloquee los clics */
+  /* Hacemos el gradiente un poco más visible */
+  background: radial-gradient(circle at 50% 50%, rgba(168, 85, 247, 0.25) 0%, transparent 50%);
+  z-index: 0; /* Lo subimos de -1 a 0 */
+  pointer-events: none; 
   animation: floatingGlow 15s ease-in-out infinite alternate;
 }
 
@@ -567,6 +570,27 @@ footer {
 /* Transición suave para el fondo de las tarjetas al hacer hover */
 .project {
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* =========================================
+   EFECTO CRISTAL GLOBAL (Glassmorphism)
+   ========================================= */
+.project, 
+.timeline-item, 
+.skill {
+  background: rgba(34, 24, 51, 0.5) !important; /* Fondo semitransparente */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  transition: all 0.3s ease;
+}
+
+/* Para las tarjetas de idiomas que hicimos con Tailwind */
+.lang-card {
+  background: rgba(34, 24, 51, 0.5) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
 }
 
 @media (max-width: 480px) {

@@ -1,4 +1,3 @@
-// js/main.js
 document.addEventListener("DOMContentLoaded", function() {
   // Buscamos tanto .reveal como las que tienen retraso
   const reveals = document.querySelectorAll(".reveal, .reveal-delay-1, .reveal-delay-2, .reveal-delay-3");
